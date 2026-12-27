@@ -24,6 +24,6 @@ This repository is a short resume. It currently lists completed certificates. I 
 
 | Certificate | Issuer |
 | --- | --- |
-| **"Python Generation": A Course for Beginners**<br>Original title: "Поколение Python": курс для начинающих | https://stepik.org/users/1131341123 |
+| **"Python Generation"** | https://stepik.org/users/1131341123 |
 | **Fundamentals of C Programming** | Center for Educational Technologies |
 | **SQL Academy profile** |	https://sql-academy.org/en/profile/6a91604fe794d30040fa4dc2 |
